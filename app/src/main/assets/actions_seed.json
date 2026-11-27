@@ -1,0 +1,3534 @@
+{
+ "categories": [
+  {
+   "key": "light",
+   "name": "빛과 하루 리듬"
+  },
+  {
+   "key": "move",
+   "name": "몸 움직이기"
+  },
+  {
+   "key": "nature",
+   "name": "자연과 바깥"
+  },
+  {
+   "key": "body",
+   "name": "몸 돌보기"
+  },
+  {
+   "key": "people",
+   "name": "사람과 연결"
+  },
+  {
+   "key": "kindness",
+   "name": "작은 친절"
+  },
+  {
+   "key": "mastery",
+   "name": "작은 정리와 해냄"
+  },
+  {
+   "key": "pleasure",
+   "name": "즐거움과 감각"
+  },
+  {
+   "key": "mind",
+   "name": "마음 돌보기"
+  },
+  {
+   "key": "create",
+   "name": "만들고 표현하기"
+  }
+ ],
+ "actions": [
+  {
+   "id": 1,
+   "text": "커튼 열기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 2,
+   "text": "방 불 켜기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 3,
+   "text": "누운 채로 창밖 하늘 바라보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 4,
+   "text": "침대에서 일어나 앉아보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 5,
+   "text": "알람 끄고 기지개 한 번 켜기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 6,
+   "text": "오늘 일어난 시간 적어두기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 7,
+   "text": "내일 일어날 시간 정해두기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 8,
+   "text": "잠들기 전 방 조명 어둡게 하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 9,
+   "text": "휴대폰을 침대에서 손 닿지 않는 곳에 두기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 10,
+   "text": "잠옷에서 편한 옷으로 갈아입기",
+   "level": 2,
+   "minutes": 3,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 11,
+   "text": "창문 열고 햇빛 5분 쬐기",
+   "level": 2,
+   "minutes": 5,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 12,
+   "text": "현관이나 베란다에서 하늘 보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "light",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 13,
+   "text": "창가 자리에서 아침 먹기",
+   "level": 2,
+   "minutes": 10,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 14,
+   "text": "낮에는 침대 말고 의자나 소파에 앉기",
+   "level": 2,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 15,
+   "text": "낮잠은 20분 알람 맞추고 자기",
+   "level": 2,
+   "minutes": 20,
+   "category": "light",
+   "times": [
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 16,
+   "text": "자기 30분 전 휴대폰 내려놓기",
+   "level": 2,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 17,
+   "text": "내일 입을 옷 꺼내두기",
+   "level": 2,
+   "minutes": 3,
+   "category": "light",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 18,
+   "text": "아침에 10분 밖에 나가 햇빛 받기",
+   "level": 3,
+   "minutes": 10,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 19,
+   "text": "해 질 녘 하늘 보러 나가기",
+   "level": 3,
+   "minutes": 15,
+   "category": "light",
+   "times": [
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 20,
+   "text": "자기 전 따뜻한 물로 샤워하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "light",
+   "times": [
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 21,
+   "text": "어제와 비슷한 시간에 일어나 보기",
+   "level": 3,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 22,
+   "text": "누운 채로 발가락 꼼지락거리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 23,
+   "text": "누운 채로 손 쥐었다 펴기 10번",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 24,
+   "text": "앉은 채로 어깨 다섯 번 돌리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 25,
+   "text": "목을 천천히 좌우로 기울이기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 26,
+   "text": "팔을 머리 위로 쭉 뻗기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 27,
+   "text": "일어나서 방 한 바퀴 걷기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 28,
+   "text": "좋아하는 노래 한 곡에 맞춰 몸 흔들기",
+   "level": 2,
+   "minutes": 4,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 29,
+   "text": "스트레칭 5분",
+   "level": 2,
+   "minutes": 5,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 30,
+   "text": "집 앞까지 나갔다 오기",
+   "level": 2,
+   "minutes": 5,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 31,
+   "text": "계단 한 층 오르기",
+   "level": 2,
+   "minutes": 2,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 32,
+   "text": "제자리 걷기 3분",
+   "level": 2,
+   "minutes": 3,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 33,
+   "text": "벽 짚고 팔굽혀펴기 10번",
+   "level": 2,
+   "minutes": 2,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 34,
+   "text": "의자에서 앉았다 일어서기 10번",
+   "level": 2,
+   "minutes": 2,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 35,
+   "text": "요가 동영상 하나 따라 하기",
+   "level": 2,
+   "minutes": 10,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 36,
+   "text": "발뒤꿈치 들었다 내리기 20번",
+   "level": 2,
+   "minutes": 2,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 37,
+   "text": "10분 산책",
+   "level": 3,
+   "minutes": 10,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 38,
+   "text": "동네 한 바퀴 걷기",
+   "level": 3,
+   "minutes": 20,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 39,
+   "text": "빠르게 15분 걷기",
+   "level": 3,
+   "minutes": 15,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 40,
+   "text": "요가 20분",
+   "level": 3,
+   "minutes": 20,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 41,
+   "text": "가벼운 근력 운동 10분",
+   "level": 3,
+   "minutes": 10,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 42,
+   "text": "한 정거장 먼저 내려 걷기",
+   "level": 3,
+   "minutes": 15,
+   "category": "move",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 43,
+   "text": "자전거 타기 15분",
+   "level": 3,
+   "minutes": 15,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 44,
+   "text": "춤 동영상 한 곡 따라 추기",
+   "level": 3,
+   "minutes": 5,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 45,
+   "text": "화분이나 식물 한 번 바라보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 46,
+   "text": "창밖 나무나 구름 1분 보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 47,
+   "text": "빗소리나 새소리 영상 틀어두기",
+   "level": 1,
+   "minutes": 3,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 48,
+   "text": "자연 풍경 사진 몇 장 넘겨보기",
+   "level": 1,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 49,
+   "text": "화분에 물 주기",
+   "level": 2,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 50,
+   "text": "창문 열고 바깥 공기 깊게 마시기",
+   "level": 2,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 51,
+   "text": "나뭇잎이나 꽃 하나 자세히 들여다보기",
+   "level": 2,
+   "minutes": 3,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 52,
+   "text": "하늘 사진 한 장 찍기",
+   "level": 2,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 53,
+   "text": "맨발로 바닥이나 잔디 느껴보기",
+   "level": 2,
+   "minutes": 3,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 54,
+   "text": "공원 벤치에 10분 앉아 있기",
+   "level": 3,
+   "minutes": 10,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 55,
+   "text": "나무가 많은 길로 돌아서 걷기",
+   "level": 3,
+   "minutes": 15,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 56,
+   "text": "물가나 강변 걷기",
+   "level": 3,
+   "minutes": 20,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 57,
+   "text": "작은 화분이나 씨앗 하나 심기",
+   "level": 3,
+   "minutes": 15,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 58,
+   "text": "동네 산책길 새로 하나 찾아보기",
+   "level": 3,
+   "minutes": 20,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 59,
+   "text": "바람 부는 날 밖에서 5분 서 있기",
+   "level": 2,
+   "minutes": 5,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 60,
+   "text": "물 한 잔 마시기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 61,
+   "text": "입술에 립밤 바르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 62,
+   "text": "손에 핸드크림 바르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 63,
+   "text": "양말 신기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 64,
+   "text": "이불 위에 걸터앉아 숨 고르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 65,
+   "text": "머리 빗기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 66,
+   "text": "과일이나 간식 하나 먹기",
+   "level": 1,
+   "minutes": 2,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 67,
+   "text": "세수하기",
+   "level": 2,
+   "minutes": 3,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 68,
+   "text": "양치하기",
+   "level": 2,
+   "minutes": 3,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 69,
+   "text": "물병 채워서 옆에 두기",
+   "level": 2,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 70,
+   "text": "따뜻한 차 한 잔 우리기",
+   "level": 2,
+   "minutes": 5,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 71,
+   "text": "머리 감기",
+   "level": 2,
+   "minutes": 10,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 72,
+   "text": "깨끗한 옷으로 갈아입기",
+   "level": 2,
+   "minutes": 3,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 73,
+   "text": "손톱 정리하기",
+   "level": 2,
+   "minutes": 5,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 74,
+   "text": "로션 바르기",
+   "level": 2,
+   "minutes": 3,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 75,
+   "text": "샤워하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 76,
+   "text": "간단한 음식 차려 먹기",
+   "level": 3,
+   "minutes": 15,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 77,
+   "text": "과일 깎아 먹기",
+   "level": 3,
+   "minutes": 10,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 78,
+   "text": "밥 한 끼 천천히 꼭꼭 씹어 먹기",
+   "level": 3,
+   "minutes": 15,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 79,
+   "text": "이불 햇볕에 털기",
+   "level": 3,
+   "minutes": 10,
+   "category": "body",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 80,
+   "text": "침대 시트 바꾸기",
+   "level": 3,
+   "minutes": 15,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 81,
+   "text": "단톡방에 이모티콘 하나 보내기",
+   "level": 1,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 82,
+   "text": "누군가의 게시물에 좋아요 누르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 83,
+   "text": "보고 싶은 사람 이름 떠올려보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 84,
+   "text": "받은 메시지에 짧게 답장하기",
+   "level": 1,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 85,
+   "text": "함께 찍은 사진 하나 다시 보기",
+   "level": 1,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 86,
+   "text": "친구에게 \"뭐 해?\" 한 마디 보내기",
+   "level": 2,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 87,
+   "text": "가족에게 안부 문자 보내기",
+   "level": 2,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 88,
+   "text": "편의점이나 가게에서 \"감사합니다\" 말하기",
+   "level": 2,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 89,
+   "text": "이웃이나 경비원께 인사하기",
+   "level": 2,
+   "minutes": 1,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 90,
+   "text": "좋았던 기억이 있는 사람에게 사진 보내기",
+   "level": 2,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 91,
+   "text": "음성 메시지 하나 남기기",
+   "level": 2,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 92,
+   "text": "누군가에게 전화 한 통 걸기",
+   "level": 3,
+   "minutes": 10,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 93,
+   "text": "카페처럼 사람 있는 곳에 30분 앉아 있기",
+   "level": 3,
+   "minutes": 30,
+   "category": "people",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 94,
+   "text": "친구와 산책 약속 잡기",
+   "level": 3,
+   "minutes": 5,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 95,
+   "text": "동네 도서관 가보기",
+   "level": 3,
+   "minutes": 30,
+   "category": "people",
+   "times": [
+    "day"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 96,
+   "text": "오랜만인 사람에게 안부 묻기",
+   "level": 3,
+   "minutes": 5,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 97,
+   "text": "같이 밥 먹자고 말해보기",
+   "level": 3,
+   "minutes": 2,
+   "category": "people",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 98,
+   "text": "누군가 잘되길 마음속으로 빌어주기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 99,
+   "text": "고마운 사람 한 명 떠올리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 100,
+   "text": "다른 사람 글에 따뜻한 댓글 달기",
+   "level": 1,
+   "minutes": 2,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 101,
+   "text": "친구에게 칭찬 한 마디 보내기",
+   "level": 2,
+   "minutes": 2,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 102,
+   "text": "가족 컵에 물 따라주기",
+   "level": 2,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 103,
+   "text": "반려동물이나 식물 돌보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 104,
+   "text": "뒷사람 위해 문 잡아주기",
+   "level": 2,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 105,
+   "text": "좋았던 가게에 좋은 리뷰 남기기",
+   "level": 2,
+   "minutes": 5,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 106,
+   "text": "고마웠던 일 문자로 전하기",
+   "level": 2,
+   "minutes": 3,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 107,
+   "text": "같이 사는 사람 몫까지 설거지하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 108,
+   "text": "응원 쪽지 써서 붙여두기",
+   "level": 3,
+   "minutes": 5,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 109,
+   "text": "필요 없는 물건 나눔 하기",
+   "level": 3,
+   "minutes": 15,
+   "category": "kindness",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 110,
+   "text": "누군가에게 작은 간식 사다 주기",
+   "level": 3,
+   "minutes": 15,
+   "category": "kindness",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 111,
+   "text": "길에 떨어진 쓰레기 하나 줍기",
+   "level": 2,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 112,
+   "text": "기부 페이지에 소액 기부하기",
+   "level": 2,
+   "minutes": 5,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 113,
+   "text": "책상 위 물건 하나 제자리에 두기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 114,
+   "text": "휴대폰 사진 하나 지우기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 115,
+   "text": "알림 하나 끄기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 116,
+   "text": "할 일 하나만 적어보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 117,
+   "text": "이불 대충 펴기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 118,
+   "text": "책상 위 물건 3개 치우기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 119,
+   "text": "컵 하나 씻기",
+   "level": 2,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 120,
+   "text": "쓰레기 한 봉지 버리기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 121,
+   "text": "메일 하나 지우거나 답하기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 122,
+   "text": "가방 정리하기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 123,
+   "text": "빨래 개기 5분",
+   "level": 2,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 124,
+   "text": "냉장고 속 오래된 것 하나 버리기",
+   "level": 2,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 125,
+   "text": "미뤄둔 답장 하나 보내기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 126,
+   "text": "설거지하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 127,
+   "text": "방 바닥 청소기 돌리기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 128,
+   "text": "빨래 돌리기",
+   "level": 3,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 129,
+   "text": "서랍 한 칸 정리하기",
+   "level": 3,
+   "minutes": 15,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 130,
+   "text": "미뤄둔 일 10분만 해보기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 131,
+   "text": "장보기 목록 쓰고 장 보러 가기",
+   "level": 3,
+   "minutes": 30,
+   "category": "mastery",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 132,
+   "text": "코드 한 줄 써보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 133,
+   "text": "책 한 쪽 읽기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 134,
+   "text": "좋아하는 노래 한 곡 듣기",
+   "level": 1,
+   "minutes": 4,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 135,
+   "text": "좋아하는 향 맡아보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 136,
+   "text": "따뜻한 담요 덮기",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 137,
+   "text": "웃긴 영상 하나 보기",
+   "level": 1,
+   "minutes": 3,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 138,
+   "text": "좋아하는 사진 다시 보기",
+   "level": 1,
+   "minutes": 2,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 139,
+   "text": "말랑한 물건 만지작거리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 140,
+   "text": "좋아하는 간식 하나 천천히 먹기",
+   "level": 1,
+   "minutes": 3,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 141,
+   "text": "따뜻한 음료 두 손으로 감싸 쥐기",
+   "level": 2,
+   "minutes": 3,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 142,
+   "text": "좋아하는 플레이리스트 틀기",
+   "level": 2,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 143,
+   "text": "만화나 웹툰 한 화 보기",
+   "level": 2,
+   "minutes": 10,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 144,
+   "text": "향초나 디퓨저 켜기",
+   "level": 2,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 145,
+   "text": "좋아하는 영화 장면 하나 다시 보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 146,
+   "text": "귀여운 동물 영상 보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 147,
+   "text": "목욕이나 족욕하기",
+   "level": 3,
+   "minutes": 20,
+   "category": "pleasure",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 148,
+   "text": "좋아하는 음식 사 먹으러 가기",
+   "level": 3,
+   "minutes": 30,
+   "category": "pleasure",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 149,
+   "text": "가보고 싶던 카페 가보기",
+   "level": 3,
+   "minutes": 30,
+   "category": "pleasure",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "out"
+  },
+  {
+   "id": 150,
+   "text": "새로운 음악 앨범 하나 들어보기",
+   "level": 3,
+   "minutes": 30,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 151,
+   "text": "게임 한 판 하기",
+   "level": 2,
+   "minutes": 10,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 152,
+   "text": "어릴 때 좋아하던 것 하나 해보기",
+   "level": 3,
+   "minutes": 15,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 153,
+   "text": "숨 천천히 세 번 쉬기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 154,
+   "text": "지금 들리는 소리 세 가지 찾기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 155,
+   "text": "손을 가슴에 얹고 \"수고했어\" 말하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 156,
+   "text": "오늘 괜찮았던 순간 하나 떠올리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 157,
+   "text": "지금 기분에 이름 붙여보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 158,
+   "text": "\"지금은 이 정도면 충분해\" 소리 내어 말하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 159,
+   "text": "고마운 것 하나 적기",
+   "level": 2,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 160,
+   "text": "4초 들이쉬고 6초 내쉬기 2분",
+   "level": 2,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 161,
+   "text": "떠오르는 생각 그대로 세 줄 적기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 162,
+   "text": "명상 음성 5분 듣기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 163,
+   "text": "몸 구석구석 힘 빼기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 164,
+   "text": "나에게 다정한 문장 하나 적기",
+   "level": 2,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 165,
+   "text": "걱정을 종이에 적고 접어두기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 166,
+   "text": "오늘 해낸 것 세 가지 적기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 167,
+   "text": "일기 5분 쓰기",
+   "level": 3,
+   "minutes": 5,
+   "category": "mind",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 168,
+   "text": "10분 명상하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 169,
+   "text": "나한테 편지 한 통 쓰기",
+   "level": 3,
+   "minutes": 15,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 170,
+   "text": "요즘 나를 지치게 하는 것 하나 적어보기",
+   "level": 3,
+   "minutes": 5,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 171,
+   "text": "종이에 아무 선이나 그어보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 172,
+   "text": "오늘 하늘 색 메모하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 173,
+   "text": "콧노래 부르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 174,
+   "text": "낙서 5분",
+   "level": 2,
+   "minutes": 5,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 175,
+   "text": "사진 한 장 찍고 제목 붙이기",
+   "level": 2,
+   "minutes": 3,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 176,
+   "text": "좋아하는 문장 하나 옮겨 적기",
+   "level": 2,
+   "minutes": 3,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 177,
+   "text": "노래 한 곡 따라 부르기",
+   "level": 2,
+   "minutes": 4,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 178,
+   "text": "색칠 공부 한 장",
+   "level": 2,
+   "minutes": 10,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 179,
+   "text": "짧은 시 한 줄 써보기",
+   "level": 2,
+   "minutes": 3,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 180,
+   "text": "간단한 요리 하나 만들기",
+   "level": 3,
+   "minutes": 20,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 181,
+   "text": "악기 10분 만지기",
+   "level": 3,
+   "minutes": 10,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 182,
+   "text": "손으로 뭔가 만들기",
+   "level": 3,
+   "minutes": 20,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 183,
+   "text": "블로그나 메모장에 오늘 이야기 쓰기",
+   "level": 3,
+   "minutes": 15,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 184,
+   "text": "그림 한 장 그리기",
+   "level": 3,
+   "minutes": 20,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 185,
+   "text": "빵이나 쿠키 굽기",
+   "level": 3,
+   "minutes": 30,
+   "category": "create",
+   "times": [
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 201,
+   "text": "창가 쪽으로 자리 옮겨 앉기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 202,
+   "text": "오늘 날씨를 한 줄로 적기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 203,
+   "text": "커튼을 끝까지 걷기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 204,
+   "text": "자기 전 내일 할 일 하나만 정하기",
+   "level": 1,
+   "minutes": 2,
+   "category": "light",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 205,
+   "text": "휴대폰 화면 밝기 낮추기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 206,
+   "text": "일어나서 창밖 보며 숨 고르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "morning"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 207,
+   "text": "불 끌 시간 정해두기",
+   "level": 2,
+   "minutes": 2,
+   "category": "light",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 208,
+   "text": "낮잠은 20분만 자기로 정하기",
+   "level": 2,
+   "minutes": 1,
+   "category": "light",
+   "times": [
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 209,
+   "text": "손목과 발목 천천히 돌리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 210,
+   "text": "앉아서 다리 펴고 발끝 당기기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 211,
+   "text": "기지개 크게 세 번 켜기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 212,
+   "text": "벽에 등 대고 30초 서 있기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 213,
+   "text": "어깨 으쓱 10번 하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 214,
+   "text": "한 발로 10초씩 서 보기",
+   "level": 2,
+   "minutes": 2,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 215,
+   "text": "방 안을 천천히 다섯 바퀴 걷기",
+   "level": 2,
+   "minutes": 3,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 216,
+   "text": "노래 두 곡 동안 스트레칭하기",
+   "level": 2,
+   "minutes": 7,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 217,
+   "text": "앉았다 일어서기 15번",
+   "level": 3,
+   "minutes": 3,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 218,
+   "text": "제자리 걷기 10분",
+   "level": 3,
+   "minutes": 10,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 219,
+   "text": "누워서 무릎 당겨 안기 30초",
+   "level": 1,
+   "minutes": 1,
+   "category": "move",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 220,
+   "text": "창밖 소리 1분 듣기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 221,
+   "text": "창문 열고 바깥 냄새 맡아보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 222,
+   "text": "창밖에서 초록색 다섯 개 찾기",
+   "level": 1,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 223,
+   "text": "구름 하나 보고 모양 떠올리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 224,
+   "text": "오늘 하늘 색을 한 단어로 적기",
+   "level": 1,
+   "minutes": 1,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 225,
+   "text": "창밖으로 달이나 별 찾아보기",
+   "level": 1,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 226,
+   "text": "자연 소리 틀고 눈 감고 2분",
+   "level": 2,
+   "minutes": 2,
+   "category": "nature",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 227,
+   "text": "따뜻한 물 한 컵 천천히 마시기",
+   "level": 1,
+   "minutes": 2,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 228,
+   "text": "손으로 얼굴 가볍게 문지르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 229,
+   "text": "어깨 1분 주무르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 230,
+   "text": "손 깨끗이 씻기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 231,
+   "text": "손톱 깎기",
+   "level": 2,
+   "minutes": 5,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 232,
+   "text": "따뜻한 물수건으로 눈 덮기",
+   "level": 1,
+   "minutes": 2,
+   "category": "body",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 233,
+   "text": "30초 동안 눈 감고 쉬기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 234,
+   "text": "물 한 잔 따라 머리맡에 두기",
+   "level": 1,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 235,
+   "text": "샤워 5분만 하기",
+   "level": 2,
+   "minutes": 5,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 236,
+   "text": "밥 먹을 때 휴대폰 내려놓기",
+   "level": 2,
+   "minutes": 1,
+   "category": "body",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 237,
+   "text": "오늘 고마웠던 것 하나 떠올리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 238,
+   "text": "나한테 수고했다고 한 줄 쓰기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 239,
+   "text": "누군가에게 해주고 싶은 말 메모하기",
+   "level": 1,
+   "minutes": 2,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 240,
+   "text": "내일의 나를 위해 컵 하나 씻어두기",
+   "level": 1,
+   "minutes": 2,
+   "category": "kindness",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 241,
+   "text": "좋아하는 사람이 잘 지내길 빌기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 242,
+   "text": "나에게 친구처럼 말 걸어 보기",
+   "level": 1,
+   "minutes": 1,
+   "category": "kindness",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 243,
+   "text": "책상 위 물건 세 개 제자리에 두기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 244,
+   "text": "쓰레기 한 곳에 모아두기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 245,
+   "text": "휴대폰 사진 다섯 장 지우기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 246,
+   "text": "입은 옷 개어두기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 247,
+   "text": "베개 정리하고 이불 펴기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 248,
+   "text": "메모에 할 일 세 개 적기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 249,
+   "text": "할 일 하나 5분만 해보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 250,
+   "text": "신발 가지런히 놓기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 251,
+   "text": "바닥에 있는 것 다섯 개 줍기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 252,
+   "text": "가방 안 정리하기",
+   "level": 2,
+   "minutes": 5,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 253,
+   "text": "책상 닦기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 254,
+   "text": "필요 없는 종이 하나 버리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 255,
+   "text": "방 한 구석 10분 정리하기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mastery",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 256,
+   "text": "좋아하는 노래 한 곡 끝까지 듣기",
+   "level": 1,
+   "minutes": 4,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 257,
+   "text": "좋아하는 냄새 맡기 (비누, 옷)",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 258,
+   "text": "어릴 때 좋아한 노래 찾아 듣기",
+   "level": 2,
+   "minutes": 4,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 259,
+   "text": "아무 글이나 한 쪽 읽기",
+   "level": 2,
+   "minutes": 3,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 260,
+   "text": "좋았던 장면 하나 떠올리기",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 261,
+   "text": "손바닥 비벼 따뜻하게 하기",
+   "level": 1,
+   "minutes": 1,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 262,
+   "text": "좋아하는 영화 장면 다시 보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "pleasure",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 263,
+   "text": "지금 드는 생각 세 단어로 적기",
+   "level": 1,
+   "minutes": 1,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 264,
+   "text": "넷 세며 들이쉬고 여섯 세며 내쉬기 다섯 번",
+   "level": 1,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 265,
+   "text": "몸에서 느껴지는 곳 세 군데 찾기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 266,
+   "text": "오늘 넘긴 일 하나 적기",
+   "level": 1,
+   "minutes": 2,
+   "category": "mind",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 267,
+   "text": "걱정 하나 종이에 적고 접어두기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 268,
+   "text": "보이는 것 다섯, 들리는 것 셋 찾기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 269,
+   "text": "3분 동안 눈 감고 소리 듣기",
+   "level": 2,
+   "minutes": 3,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 270,
+   "text": "나를 힘들게 하는 생각 하나 적어보기",
+   "level": 3,
+   "minutes": 10,
+   "category": "mind",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 271,
+   "text": "종이에 낙서 한 장 하기",
+   "level": 1,
+   "minutes": 3,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 272,
+   "text": "오늘을 한 문장으로 쓰기",
+   "level": 1,
+   "minutes": 2,
+   "category": "create",
+   "times": [
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 273,
+   "text": "좋아하는 단어 세 개 적기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 274,
+   "text": "방 안 무언가 사진 한 장 찍기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "in"
+  },
+  {
+   "id": 275,
+   "text": "짧은 시 세 줄 쓰기",
+   "level": 2,
+   "minutes": 5,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 276,
+   "text": "종이 하나 접어 보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 277,
+   "text": "콧노래 한 소절 부르기",
+   "level": 1,
+   "minutes": 1,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  },
+  {
+   "id": 278,
+   "text": "오늘 본 것 하나 그려보기",
+   "level": 2,
+   "minutes": 5,
+   "category": "create",
+   "times": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ],
+   "place": "any"
+  }
+ ]
+}
