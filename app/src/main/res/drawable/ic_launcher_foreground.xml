@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 단색 아이콘(테마 아이콘)용: 나이테 + 새싹 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2.4"
+        android:pathData="M54,58.5m-29,0a29,29 0,1 1,58 0a29,29 0,1 1,-58 0M54,58.5m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0M54,58.5m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2.4"
+        android:strokeLineCap="round" android:pathData="M54,58V34" />
+    <path android:fillColor="#FF000000"
+        android:pathData="M53,32C49,26 43,25 38,27C42,33 48,34 53,32ZM55,30C59,23 66,21 72,23C68,30 61,32 55,30Z" />
+</vector>
