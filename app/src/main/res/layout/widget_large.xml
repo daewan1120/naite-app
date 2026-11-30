@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 큰 위젯 (4×2 기본): 나무, 날짜, 기분 원과 뜻풀이, 오늘의 작은 미션 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/widget_tree"
+        android:layout_width="108dp"
+        android:layout_height="match_parent"
+        android:contentDescription="오늘의 나무. 누르면 무울이 열려요"
+        android:scaleType="fitCenter"
+        android:src="@drawable/tree_seedling" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="8dp">
+
+        <TextView
+            android:id="@+id/widget_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="무울"
+            android:textColor="@color/widget_text"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/widget_line"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="오늘 기분은? 누르면 바로 저장돼요"
+            android:textColor="@color/widget_sub"
+            android:textSize="13sp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/widget_mood_5"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="가벼워요"
+                android:padding="3dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/mood_5" />
+            <ImageView
+                android:id="@+id/widget_mood_4"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="괜찮아요"
+                android:padding="3dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/mood_4" />
+            <ImageView
+                android:id="@+id/widget_mood_3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="그저 그래요"
+                android:padding="3dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/mood_3" />
+            <ImageView
+                android:id="@+id/widget_mood_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="무거워요"
+                android:padding="3dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/mood_2" />
+            <ImageView
+                android:id="@+id/widget_mood_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="많이 무거워요"
+                android:padding="3dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/mood_1" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="가벼워요"
+                android:textColor="@color/widget_sub"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="많이 무거워요"
+                android:textColor="@color/widget_sub"
+                android:textSize="12sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/widget_mission_row"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/widget_chip"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="4dp">
+
+            <ImageView
+                android:id="@+id/widget_mission_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/widget_icon_bg"
+                android:importantForAccessibility="no"
+                android:padding="4dp"
+                android:src="@drawable/ic_cat_mind"
+                android:tint="@color/widget_accent" />
+
+            <TextView
+                android:id="@+id/widget_mission"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="8dp"
+                android:paddingEnd="6dp"
+                android:text="작은 미션"
+                android:textColor="@color/widget_text"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/widget_mission_go"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:background="@drawable/widget_button"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="하기"
+                android:textColor="@color/widget_on_accent"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

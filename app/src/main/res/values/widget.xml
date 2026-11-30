@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 색과 모서리. 어두운 모드는 values-night, Android 12+ 모서리는 values-v31 -->
+<resources>
+    <color name="widget_bg">#FFFDF9</color>
+    <color name="widget_text">#2A231C</color>
+    <color name="widget_sub">#6B5F52</color>
+    <color name="widget_line">#E4DCCF</color>
+    <color name="widget_chip">#EBDDC8</color>
+    <color name="widget_accent">#6E4526</color>
+    <color name="widget_on_accent">#FFFFFF</color>
+    <dimen name="widget_radius">24dp</dimen>
+    <dimen name="widget_inner_radius">14dp</dimen>
+</resources>
