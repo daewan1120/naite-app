@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 공유하기로 내보내는 그림만 (앱 캐시의 exports 폴더) -->
+<paths>
+    <cache-path name="exports" path="exports/" />
+</paths>
